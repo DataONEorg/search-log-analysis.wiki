@@ -2,8 +2,8 @@
 
 ## List `logevents`
 
-```json
-GET _search 
+```
+curl -XGET "http://localhost:9200/_search" -H 'Content-Type: application/json' -d'
 {
   "query": {
     "bool": {
@@ -17,7 +17,7 @@ GET _search
       ]
     }
   }
-}
+}'
 ```
 
 ## List `logevents` in date range
@@ -53,7 +53,6 @@ curl -XGET "http://localhost:9200/_search" -H 'Content-Type: application/json' -
             }
           }
         }
-
       ]
     }
   }
