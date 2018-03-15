@@ -1,6 +1,8 @@
 
 ## List `logevents`
 
+This query just returns entries of the `_type` `logevent`.
+
 ```
 curl -XGET "http://localhost:9200/_search" -H 'Content-Type: application/json' -d'
 {
@@ -20,6 +22,8 @@ curl -XGET "http://localhost:9200/_search" -H 'Content-Type: application/json' -
 ```
 
 ## List `logevents` in date range
+
+This query gets a list of `logevent` records from within a defined time period and only returns the `pid` and `dateLogged` values (plus the other metadata always returned by elasticsearch).
 
 ```bash
 curl -XGET "http://localhost:9200/_search" -H 'Content-Type: application/json' -d'
