@@ -22,8 +22,8 @@ GET _search
 
 ## List `logevents` in date range
 
-```json
-GET _search 
+```bash
+curl -XGET "http://localhost:9200/_search" -H 'Content-Type: application/json' -d'
 {
   "_source": {
     "includes": ["pid","dateLogged" ]
@@ -57,5 +57,5 @@ GET _search
       ]
     }
   }
-}
+}'
 ```
